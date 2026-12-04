@@ -1,0 +1,45 @@
+{
+  "name": "peptide-calculators",
+  "version": "0.1.0",
+  "description": "Dependency-free molecular-weight and dilution calculators for peptide sourcing work.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/index.js",
+    "index.d.ts",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foxdock/peptide-calculators.git"
+  },
+  "homepage": "https://github.com/foxdock/peptide-calculators#readme",
+  "bugs": {
+    "url": "https://github.com/foxdock/peptide-calculators/issues"
+  },
+  "keywords": [
+    "peptide",
+    "molecular weight",
+    "calculator",
+    "dilution",
+    "amino acid",
+    "c1v1"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
+}
