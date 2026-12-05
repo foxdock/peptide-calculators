@@ -11,6 +11,12 @@ Zero dependencies, ES modules, runs in Node.js 18+ and in the browser, and ships
 ## Install
 
 ```sh
+npm install peptide-calculators
+```
+
+Or straight from the source repository:
+
+```sh
 npm install github:foxdock/peptide-calculators
 ```
 
